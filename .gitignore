@@ -1,0 +1,30 @@
+# Laravel
+/api-pengumuman/vendor
+/api-pengumuman/node_modules
+/api-pengumuman/.env
+/api-pengumuman/storage/*.key
+/api-pengumuman/storage/app/*
+!/api-pengumuman/storage/app/.gitignore
+/api-pengumuman/storage/framework/cache/*
+!/api-pengumuman/storage/framework/cache/.gitignore
+/api-pengumuman/storage/framework/sessions/*
+!/api-pengumuman/storage/framework/sessions/.gitignore
+/api-pengumuman/storage/framework/views/*
+!/api-pengumuman/storage/framework/views/.gitignore
+/api-pengumuman/storage/logs/*
+!/api-pengumuman/storage/logs/.gitignore
+
+# Next.js
+/ui-pengumuman/node_modules
+/ui-pengumuman/.next
+/ui-pengumuman/out
+/ui-pengumuman/.env*.local
+/ui-pengumuman/.vercel
+
+# Docker
+docker-compose.override.yml
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
